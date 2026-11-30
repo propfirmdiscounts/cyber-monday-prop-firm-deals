@@ -1,36 +1,27 @@
 # Cyber Monday Prop Firm Deals & Discount Codes (2026)
 
-Explore Cyber Monday prop firm deals and discount codes from 18 proprietary trading firms, with 22 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Cyber Monday prop firm deals and discount codes from 18 proprietary trading firms, with 25 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Cyber Monday discount codes in the 2025 season are 80% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 40% OFF with code PFD at Blue Guardian, and 40% OFF with code PFD at FundingTraders.
+As of November 2026, the biggest verified Cyber Monday discount codes in the 2026 season are 70% OFF with code PFD at FundingTraders, and 50% OFF with code PFD at ThinkCapital.
 
-**The Cyber Monday 2026 season is coming soon.** The last season that ran was 2025: 21 deals from 18 firms, published 2025-12-01 to 2025-12-16. Discount codes are not seasonal — every one below works today — and new 2026 Cyber Monday deals appear here as they are published, so check back for the lineup.
-
-## Prop Firms with the Highest Cyber Monday Discounts 2025
+## Prop Firms with the Highest Cyber Monday Discounts 2026
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Cyber Monday deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
-| 1 | Phidias Propfirm | PFD | 80% | Cyber Sale: 80% Off OTP & 60% Off Challenge Fees (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-sale-80-off/) | Ended | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
-| 2 | FundingTraders | PFD | 40% | Cyber Monday Deal: 40% Off + 100% Profit Split (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-40-off-100-profit-split/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 3 | Earn2Trade | PFD | 60% | Cyber Monday Sale: 60% OFF Entry Cost + $0 Activation Fee (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-cyber-monday-promotion/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
-| 4 | Goat Funded Trader | CSV | 40% | Cyber Wave: 40% OFF All Plans (Ends Dec 7) (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-wave-40-off/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
-| 5 | Atlas Funded | PFD | 50% | Half price on all accounts for Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-all-accounts-cyber-monday/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 6 | QT Funded | PFDDEAL | 50% | Cyber Monday Deal: 55% OFF + Free Account | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-cyber-monday-55-off-free-account-2/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
-| 7 | QT Futures | PFDDEAL | 50% | Cyber Monday Deal: 30% OFF Purchase & Activation Fees | [View Deal](https://propfirmdiscount.com/deals/qt-futures/qt-funded-cyber-monday-30-off-fees/) | Ended | [QT Futures Page](https://propfirmdiscount.com/prop-firm/qt-futures/) |
-| 8 | TX3 Funding | PFD1 | 50% | Cyber Monday Sale: 30% OFF Forex Challenges | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-cyber-monday-30-off-forex/) | Ended | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
-| 9 | AquaFunded | PFD | 35% | Cyber Monday Offer: 40% OFF All Accounts + 120% Refund | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-40-off-120-refund/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
-| 10 | Blue Guardian | PFD | 40% | Cyber Monday Deal: 40% OFF Select Accounts & 30% OFF Site-Wide (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-cyber-monday-40-off-sale/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 1 | FundingTraders | PFD | 70% | 70% Off Every Account For Cyber Monday (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) | Limited time | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
+| 2 | ThinkCapital | PFD | 50% | Cyber Monday: 50% Off Every Account (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) | 2026-12-06 | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
+| 3 | Funding Your Trades | PFD | 2% | Cyber Monday: 55% Off Everything, 3 For One Price | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) | 2026-12-01 | [Funding Your Trades Page](https://propfirmdiscount.com/prop-firm/funding-your-trades/) |
 
-The latest recorded Cyber Monday-tagged promotion is Earn2Trade offering Cyber Monday Sale: 60% OFF Entry Cost + $0 Activation Fee (code PFD), published on December 16, 2025. The offer has since ended.
+The latest recorded Cyber Monday-tagged promotion is Funding Your Trades offering Cyber Monday: 55% Off Everything, 3 For One Price, published on November 30, 2026. Offer ends: 2026-12-01.
 
 - Event: Cyber Monday
-- Cyber Monday deals in this dataset: 22
+- Cyber Monday deals in this dataset: 25
 - Firms represented: 18
-- Deals published in 2025: 21
-- Firms with a code in the 2025 season: 18
-- Newest deal: 2025-12-16
+- Deals published in 2026: 3
+- Firms with a code in the 2026 season: 3
+- Newest deal: 2026-11-30
 - GitHub repository: [Cyber Monday Deals Repository](https://github.com/propfirmdiscounts/cyber-monday-prop-firm-deals)
-- All Cyber Monday-tagged deals on the main site: 58 (22 of them from firms with a verified code, listed below)
+- All Cyber Monday-tagged deals on the main site: 62 (25 of them from firms with a verified code, listed below)
 - Event page: [Cyber Monday Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/cyber-monday/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -41,21 +32,29 @@ This repository includes Cyber Monday-tagged deals from firms with a verified st
 
 **What is the newest Cyber Monday prop firm deal?**
 
-**Cyber Monday Sale: 60% OFF Entry Cost + $0 Activation Fee (code PFD)** from Earn2Trade — published 2025-12-16. Offer: 60% off. Offer has ended.
+**Cyber Monday: 55% Off Everything, 3 For One Price** from Funding Your Trades — published 2026-11-30. Offer: 55% off. Offer ends: 2026-12-01.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 18 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 90% off with code PFD at Phidias Propfirm. The code is separate from the Cyber Monday offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 18 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 81% off with code PFD at FundingTraders. The code is separate from the Cyber Monday offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 60% off. Standing discount codes among these firms run 90% off, and every deal in the history below states its own figure.
+The newest deal is 55% off. Standing discount codes among these firms run 81% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Cyber Monday Prop Firm Deal History
 
-Total deals tracked: **22**
+Total deals tracked: **25**
+
+### 2026 Cyber Monday Deals (3 deals)
+
+| Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | Funding Your Trades | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
+| 2026-11-30 | ThinkCapital | ThinkCapital: Cyber Monday: 50% Off Every Account (code PFD) | 50% off | 2026-12-06 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) |
+| 2026-11-30 | FundingTraders | FundingTraders: 70% Off Every Account For Cyber Monday (code PFD) | 70% off | Limited time | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) |
 
 ### 2025 Cyber Monday Deals (21 deals)
 
@@ -75,7 +74,7 @@ Total deals tracked: **22**
 | 2025-12-01 | Trade The Pool | Trade The Pool: Cyber Monday: 15% OFF All Evaluation Accounts | 15% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-cyber-monday-15-off-all-evaluations/) |
 | 2025-12-01 | AquaFunded | AquaFunded: Cyber Monday Offer: 40% OFF All Accounts + 120% Refund | 40% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-40-off-120-refund/) |
 | 2025-12-01 | Blue Guardian | Blue Guardian: Cyber Monday Deal: 40% OFF Select Accounts & 30% OFF Site-Wide (code PFD) | 40% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-cyber-monday-40-off-sale/) |
-| 2025-12-01 | ThinkCapital | ThinkCapital: Cyber Monday Offer: 38% OFF + Free Challenge at Payout | 38% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-38-off-free-challenge/) |
+| 2025-12-01 | ThinkCapital | ThinkCapital: Cyber Monday Offer: 38% OFF + Free Challenge at Payout (code PFD) | 38% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-38-off-free-challenge/) |
 | 2025-12-01 | Equity Edge | Equity Edge: Cyber Monday Sale: 50% Off + Free Instant Account | 50% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-cyber-monday-50-off-free-instant-account/) |
 | 2025-12-01 | Dominion Funding | Dominion Funding: Cyber Monday Sale: 30% Off All Accounts | 30% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-cyber-monday-30-off/) |
 | 2025-12-01 | Earn2Trade | Earn2Trade: Cyber Monday Offer: 60% OFF + Free Activation (code PFD) | 60% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-cyber-monday-60-off-free-activation/) |
