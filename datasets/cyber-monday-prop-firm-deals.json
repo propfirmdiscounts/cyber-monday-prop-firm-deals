@@ -1,5 +1,205 @@
 [
   {
+    "deal_id": 13549,
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "title": "35% Off Every CFD Account This Week",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Cfd Accounts (150% Fee Refund After The 4Th Payout)"
+    ],
+    "discount_value": "35%",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "date_published": "2026-11-30",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded"
+  },
+  {
+    "deal_id": 13543,
+    "prop_firm": "Phidias Propfirm",
+    "prop_firm_slug": "phidias-propfirm",
+    "title": "Up to 90% Off Every Account Today (code PFD)",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Account (25K Express To Live, 50K Fundamental And 50K Premium Priced)"
+    ],
+    "discount_value": "90%",
+    "standing_code": "PFD",
+    "standing_discount": "90%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-11-30 17:00 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/phidias-propfirm/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/phidiaspropfirm"
+  },
+  {
+    "deal_id": 13542,
+    "prop_firm": "Doji Funding",
+    "prop_firm_slug": "doji-funding",
+    "title": "Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "1-Step Challenges, $5K To $200K, Default Rules (Free $5K 1-Step With Challenges From $30K)"
+    ],
+    "discount_value": "70%",
+    "standing_code": "PFD",
+    "standing_discount": "70%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-11-30 23:59",
+    "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/doji-funding/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/dojifunding"
+  },
+  {
+    "deal_id": 13541,
+    "prop_firm": "Funded Trading Plus",
+    "prop_firm_slug": "funded-trading-plus",
+    "title": "40% Off Instant Funding Extended for Cyber Monday",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant Funding Accounts, Every Account Size"
+    ],
+    "discount_value": "40%",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-01",
+    "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-trading-plus/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus"
+  },
+  {
+    "deal_id": 13535,
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "title": "45% Off Evaluations This Cyber Week",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Evaluations (Not Valid On Atlas Access)"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-04",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded"
+  },
+  {
+    "deal_id": 13534,
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "title": "All Accounts at 50% Off This Cyber Monday (code CSV)",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts"
+    ],
+    "discount_value": "50%",
+    "standing_code": "CSV",
+    "standing_discount": "55%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-01",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded"
+  },
+  {
+    "deal_id": 13533,
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "title": "45% Off Pro Singles, Bundles Save Up to 60%",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant Funding Pro Accounts (Single Accounts Via The Code; Bundles Of 5 Same-Size Accounts)"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-01",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding"
+  },
+  {
+    "deal_id": 13532,
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "title": "35% Off Every Account This Cyber Monday",
+    "event": "Cyber Monday",
+    "offer_type": "deal",
+    "scope": [
+      "All Accounts (150% Refund On Cfd Accounts Only)"
+    ],
+    "discount_value": "35%",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "date_published": "2026-11-30",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded"
+  },
+  {
+    "deal_id": 13531,
+    "prop_firm": "Bullwaves Prime",
+    "prop_firm_slug": "bullwaves",
+    "title": "65% Off Every Challenge Plus PS5 Draw Entry",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Challenge (Plus Guaranteed Entry To The Ps5 + Gta Vi Draw With Every Purchase)"
+    ],
+    "discount_value": "65%",
+    "standing_code": "PFD",
+    "standing_discount": "10%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-11-30 19:00 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullwaves/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/bullwaves"
+  },
+  {
+    "deal_id": 13529,
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "title": "40% Off 5K to 25K, 25% Off 50K to 200K Today",
+    "event": "Cyber Monday",
+    "offer_type": "coupon",
+    "scope": [
+      "5K To 200K Accounts, Tiered By Account Size"
+    ],
+    "discount_value": "40%",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "date_published": "2026-11-30",
+    "date_exp": "2026-11-30 18:59 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/",
+    "last_verified": "2026-11-30",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader"
+  },
+  {
     "deal_id": 13526,
     "prop_firm": "Funding Your Trades",
     "prop_firm_slug": "funding-your-trades",

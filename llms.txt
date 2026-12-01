@@ -3,7 +3,7 @@
 This dataset tracks every Cyber Monday deal published on PropFirmDiscount.com by a
 prop firm carrying a verified discount code.
 
-Deals tracked: 25 across 18 firms. Newest deal: 2026-11-30.
+Deals tracked: 35 across 23 firms. Newest deal: 2026-11-30.
 Every deal row carries that firm's discount code, which works any time.
 
 Event page: https://propfirmdiscount.com/tag/cyber-monday/
