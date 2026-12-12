@@ -4,7 +4,7 @@ Cyber Monday prop firm deals and the discount codes of the firms that ran them.
 
 ## Dataset
 
-35 deals from 23 prop firms, newest 2026-11-30.
+36 deals from 24 prop firms, newest 2026-11-30.
 Each row states the deal, its dates, the firm's discount code, and where to redeem it.
 
 ## Links
